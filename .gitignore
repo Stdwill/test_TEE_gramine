@@ -1,1 +1,9 @@
-/OUTPUT
+node_modules/
+build/
+*.sig
+*.manifest
+*.manifest.sgx
+*.manifest.template
+# 如果你也不想上传测试结果，可以加上：
+benchmark_result.json
+cpu_samples.csv
