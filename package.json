@@ -1,0 +1,17 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "This directory contains a Makefile and template manifest to run Node.js on Gramine. This example uses Node.js installed on the system instead of compiling from source as some of the other examples do.",
+  "main": "helloworld.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "solc": "^0.8.34",
+    "web3": "^4.16.0"
+  }
+}

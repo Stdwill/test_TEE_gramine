@@ -1,0 +1,7 @@
+{
+  "rpcUrl": "http://127.0.0.1:8545",
+  "deployer": "0x88C96c9FB373F99af0233446E004224fD8e53FA3",
+  "tokenAddress": "0x3B8CEEb9476F3db6984F2b7dc5F130c4B07c751f",
+  "htlcAddress": "0x5CA2996841e404BEb8B7B106b6211535A6A44E5F",
+  "updatedAt": "2026-03-20T16:45:01.600Z"
+}
